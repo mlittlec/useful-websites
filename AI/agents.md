@@ -14,3 +14,4 @@
 - [Paperclip](https://github.com/paperclipai/paperclip)
 - [Hermes Agent (self-hosted)](https://hermes-agent.ai/self-hosting)
 - [Turnstone - Self-hosted, local-first orchestration for tool-using AI agents.](https://github.com/turnstonelabs/turnstone)
+  - [YouTube video from Wendell Wilson (a co-creator) about Turnstone](https://www.youtube.com/watch?v=gN_iZXxh24Q)
