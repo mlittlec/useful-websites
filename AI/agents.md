@@ -13,3 +13,4 @@
 
 - [Paperclip](https://github.com/paperclipai/paperclip)
 - [Hermes Agent (self-hosted)](https://hermes-agent.ai/self-hosting)
+- [Turnstone - Self-hosted, local-first orchestration for tool-using AI agents.](https://github.com/turnstonelabs/turnstone)
