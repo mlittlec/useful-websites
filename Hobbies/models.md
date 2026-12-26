@@ -24,6 +24,7 @@
 ## Resin Models
 
 - [Matador models - might ber closed](https://www.matadormodels.co.uk/index.htm)
+- [Fischkopp Company (Germany) - Highly detailed resin kits for RR Merlin (Spitfire & Hurricane) and Daimler Benz DB605A or B German aircraft]
 
 ## Home Printer Models
 
